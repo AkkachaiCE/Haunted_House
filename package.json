@@ -13,6 +13,7 @@
   },
   "dependencies": {
     "lil-gui": "^0.20.0",
-    "three": "^0.174.0"
+    "three": "^0.174.0",
+    "vercel": "^46.0.0"
   }
 }
